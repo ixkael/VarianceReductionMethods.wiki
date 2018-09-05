@@ -20,6 +20,8 @@ Tappering (Paz & Sanchez 2016)
 - Precision matrix expansion from C = A + B with A well understood theoretically
 -- **What is the distribution of the PME estimate?**
 -- Jackknifing / using sub-boxes in one or multiple simulations 
+-- Exploiting sparsity of precision matrix: Padmanabhan et al https://arxiv.org/pdf/1512.01241.pdf
+-- Modeling non-Gaussian short scale physics and fitting for it with simulations or jackknife: O'Connel and Eisenstein (https://arxiv.org/pdf/1808.05978.pdf) https://arxiv.org/abs/1510.01740 
 
 ## Parameter / data compression
 
